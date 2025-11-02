@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishnu Vardhan | AI/ML Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Simple Icons for Skills -->
+    <script src="https://cdn.jsdelivr.net/npm/simple-icons@v11/umd/simple-icons.js"></script>
+    <style>
+        /* Custom font import for a high-tech look */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        
+        /* Dark Theme Setup */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0d1117; /* Deep GitHub Dark Background */
+            color: #c9d1d9; /* Light text */
+            transition: background-color 0.5s;
+        }
+
+        /* Subtle Animated Background for Creativity (optional) */
+        .creative-bg {
+            background: #0d1117;
+            animation: pulse-shadow 15s infinite alternate;
+        }
+
+        @keyframes pulse-shadow {
+            0% { box-shadow: 0 0 10px rgba(0, 255, 170, 0.1), 0 0 20px rgba(0, 255, 170, 0.05); }
+            100% { box-shadow: 0 0 20px rgba(0, 255, 170, 0.2), 0 0 40px rgba(0, 255, 170, 0.1); }
+        }
+
+        /* Section Title Underline */
+        .section-title {
+            position: relative;
+            display: inline-block;
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+            color: #58a6ff; /* Blue accent */
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 70%;
+            height: 3px;
+            background-color: #00ffaa; /* Bright cyan/green accent */
+            border-radius: 2px;
+        }
+
+        /* Styling for the skills logos/buttons */
+        .skill-icon-card {
+            background-color: #161b22; /* Slightly lighter dark card background */
+            transition: transform 0.2s, box-shadow 0.2s;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+        }
+        .skill-icon-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 4px 15px rgba(0, 255, 170, 0.2);
+        }
+
+        /* Profile image object-position fix */
+        .profile-img {
+            object-fit: cover;
+            object-position: top; /* Anchors the image content to the top of the frame */
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Main Container -->
+    <div id="app" class="min-h-screen p-4 sm:p-10">
+        <div class="max-w-6xl mx-auto creative-bg rounded-3xl shadow-2xl overflow-hidden border border-[#21262d]">
+
+            <!-- HEADER - Large and Prominent -->
+            <header class="p-8 md:p-12 bg-[#161b22] text-white flex flex-col md:flex-row justify-start items-center space-y-6 md:space-x-8 md:space-y-0 border-b border-[#21262d]">
+                
+                <!-- Profile Picture and Title Block -->
+                <img 
+                    src="https://res.cloudinary.com/dp2cvy0zy/image/upload/v1762078272/Gemini_Generated_Image_cjj63ecjj63ecjj6_edvpys.png" 
+                    alt="Vishnu Vardhan Profile" 
+                    class="w-36 h-36 md:w-44 md:h-44 rounded-xl border-4 border-[#00ffaa] shadow-2xl profile-img"
+                    onerror="this.onerror=null;this.src='https://placehold.co/176x176/00ffaa/0d1117?text=VV';this.alt='Image not found, showing initials';"
+                >
+                <div class="text-center md:text-left space-y-2">
+                    <h1 class="text-5xl sm:text-6xl font-extrabold tracking-tight text-[#00ffaa]">Vishnu Vardhan Sathani</h1>
+                    <p class="text-2xl font-light text-[#58a6ff]">Aspiring Data Scientist | MCA in AI/ML</p>
+                </div>
+            </header>
+
+            <!-- MAIN CONTENT AREA - SINGLE VERTICAL COLUMN -->
+            <main class="p-8 md:p-12 space-y-16">
+
+                <!-- 1. PROFILE SUMMARY -->
+                <section class="full-width-section border-b border-gray-700 pb-8">
+                    <h2 class="section-title text-3xl font-bold">Profile</h2>
+                    <p class="text-gray-300 leading-relaxed text-lg">
+                        I am Vishnu Vardhan Sathani, an aspiring Data Scientist pursuing my MCA in Artificial Intelligence and Machine Learning at Lovely Professional University (LPU), in collaboration with IBM. My core passion lies in exploring complex datasets, uncovering strategic insights, and engineering intelligent solutions that drive real-world impact.
+                        <br><br>
+                        Proficient in a robust stack including Python, SQL, Tableau, and Machine Learning algorithms, I am driven by logical thinking and continuous learning. I seek to merge cutting-edge technology and creative problem-solving to contribute meaningful innovations to the IT field.
+                    </p>
+                </section>
+
+                <!-- 2. TECHNICAL SKILLS - Interactive Logos -->
+                <section class="full-width-section border-b border-gray-700 pb-8">
+                    <h2 class="section-title text-3xl font-bold">Technical Skills</h2>
+                    <div class="flex flex-wrap gap-4 justify-center md:justify-start">
+
+                        <!-- Programming/DB -->
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="python" class="w-6 h-6 text-yellow-400"></i>
+                            <span>Python (Advanced)</span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="database" class="w-6 h-6 text-blue-500"></i>
+                            <span>MySQL (ETL)  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="database" class="w-6 h-6 text-gray-400"></i>
+                            <span>NoSQL / MongoDB  </span>
+                        </div>
+                        
+                        <!-- ML/DSA -->
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="layout-grid" class="w-6 h-6 text-red-400"></i>
+                            <span>Machine Learning (Classification/Regression/EVM algorithms)  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="git-branch" class="w-6 h-6 text-purple-400"></i>
+                            <span>DSA (Stacks, Queues, Sorting algorithms)  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="message-square-text" class="w-6 h-6 text-green-400"></i>
+                            <span>NLP  </span>
+                        </div>
+
+                        <!-- Tools/Visualization -->
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="bar-chart-3" class="w-6 h-6 text-sky-400"></i>
+                            <span>Tableau  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="layout-dashboard" class="w-6 h-6 text-yellow-400"></i>
+                            <span>Power BI  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="file-spreadsheet" class="w-6 h-6 text-teal-400"></i>
+                            <span>Advanced Excel  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="laptop" class="w-6 h-6 text-orange-400"></i>
+                            <span>Jupyter / Colab  </span>
+                        </div>
+                        <div class="skill-icon-card p-3 rounded-xl flex items-center space-x-2 text-sm font-medium text-[#00ffaa]">
+                            <i data-lucide="git-fork" class="w-6 h-6 text-white"></i>
+                            <span>Git  </span>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 3. EDUCATION -->
+                <section class="full-width-section border-b border-gray-700 pb-8">
+                    <h2 class="section-title text-3xl font-bold">Education</h2>
+                    <ul class="space-y-6">
+                        <!-- MCA in AI/ML -->
+                        <li class="border-l-4 border-[#00ffaa] pl-4 p-2 bg-[#161b22] rounded-md">
+                            <p class="font-bold text-[#58a6ff]">MCA in AI and ML</p>
+                            <p class="text-sm text-gray-400">Pursuing, Lovely Professional University (LPU), in collaboration with IBM</p>
+                        </li>
+                        <!-- Bachelor's Degree -->
+                        <li class="border-l-4 border-[#00ffaa] pl-4 p-2 bg-[#161b22] rounded-md">
+                            <p class="font-bold text-[#58a6ff]">Bachelor of Science in Data Science</p>
+                            <p class="text-sm text-gray-400">Telangana University | GPA: 8.25</p>
+                        </li>
+                        <!-- Intermediate -->
+                        <li class="border-l-4 border-[#00ffaa] pl-4 p-2 bg-[#161b22] rounded-md">
+                            <p class="font-bold text-[#58a6ff]">Intermediate (SR Junior College)</p>
+                            <p class="text-sm text-gray-400">GPA: 9.08</p>
+                        </li>
+                         <!-- SSC (10th) -->
+                        <li class="border-l-4 border-[#00ffaa] pl-4 p-2 bg-[#161b22] rounded-md">
+                            <p class="font-bold text-[#58a6ff]">SSC (St Francis de sales high school)</p>
+                            <p class="text-sm text-gray-400">GPA: 9.3</p>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 4. PROJECTS -->
+                <section class="full-width-section border-b border-gray-700 pb-8">
+                    <h2 class="section-title text-3xl font-bold">Featured Projects</h2>
+
+                    <!-- Project 1: Flipkart Review Sentiment Analysis -->
+                    <div class="project-card p-6 bg-[#161b22] rounded-xl shadow-lg transition duration-300 hover:shadow-2xl hover:shadow-teal-900/50 mb-8">
+                        <h3 class="text-2xl font-bold text-[#00ffaa] flex items-center mb-3">
+                            <i data-lucide="message-square" class="w-6 h-6 mr-3"></i>
+                            Flipkart Review Sentiment Analysis
+                        </h3>
+                        <p class="text-sm font-medium text-gray-400 mb-4">Tools: Python, SQL, Excel, NLP</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-300 mb-4 ml-4">
+                            <li>Used NLP and Matplotlib to classify 923 positive, 96 negative, and 1283 neutral scores from Flipkart reviews.</li>
+                            <li>Delivered actionable insights confirming high customer satisfaction and suggesting product improvements.</li>
+                        </ul>
+                        <!-- Link to Project 1 Credentials -->
+                        <a href="https://drive.google.com/file/d/1zti1VMoUB2wW1FdLuMwAhe7-aD8GvZKT/view" target="_blank" class="inline-flex items-center text-sm font-semibold text-[#58a6ff] hover:text-[#00ffaa] transition duration-150 mt-2 border-b border-dashed border-transparent hover:border-[#00ffaa]">
+                            <i data-lucide="external-link" class="w-4 h-4 mr-1"></i>
+                            View Project Report
+                        </a>
+                    </div>
+
+                    <!-- Project 2: Rides Data Analysis -->
+                    <div class="project-card p-6 bg-[#161b22] rounded-xl shadow-lg transition duration-300 hover:shadow-2xl hover:shadow-teal-900/50">
+                        <h3 class="text-2xl font-bold text-[#00ffaa] flex items-center mb-3">
+                            <i data-lucide="bar-chart-3" class="w-6 h-6 mr-3"></i>
+                            Rides Data Analysis
+                        </h3>
+                        <p class="text-sm font-medium text-gray-400 mb-4">Tools: Tableau, Excel, MySQL</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-300 mb-4 ml-4">
+                            <li>Enhanced supply team understanding of user and driver interaction via Tableau visualizations.</li>
+                            <li>Provided actionable insights on ride cancellations and driver behavior to significantly reduce loss rates.</li>
+                        </ul>
+                        <!-- Link to Project 2 Credentials -->
+                        <a href="https://docs.google.com/presentation/d/1gLA4n9bbs3GuNrByYdbfh-Pg50P31gAg/edit?slide=id.p1#slide=id.p1" target="_blank" class="inline-flex items-center text-sm font-semibold text-[#58a6ff] hover:text-[#00ffaa] transition duration-150 mt-2 border-b border-dashed border-transparent hover:border-[#00ffaa]">
+                            <i data-lucide="external-link" class="w-4 h-4 mr-1"></i>
+                            View Project Presentation
+                        </a>
+                    </div>
+                </section>
+                
+                <!-- 5. CERTIFICATIONS -->
+                <section class="full-width-section border-b border-gray-700 pb-8">
+                    <h2 class="section-title text-3xl font-bold">Certifications</h2>
+                    <ul class="space-y-4 text-gray-300">
+                         <!-- Data Science Workshop at IIT Hyderabad -->
+                        <li class="flex items-start bg-[#161b22] p-3 rounded-md border-l-4 border-[#58a6ff]">
+                            <i data-lucide="brain" class="w-5 h-5 text-[#00ffaa] flex-shrink-0 mr-3 mt-1"></i>
+                            <div>
+                                <a href="https://drive.google.com/file/d/1WxwOzVVfyuhSfpRoIFfoEO83We-cZ_TP/view?usp=sharing" target="_blank" class="font-semibold text-[#58a6ff] hover:text-[#00ffaa] transition-colors">
+                                    Data Science Workshop
+                                </a>
+                                <p class="text-sm text-gray-400">IIT Hyderabad</p>
+                            </div>
+                        </li>
+                        
+                        <!-- Oracle Certification -->
+                        <li class="flex items-start bg-[#161b22] p-3 rounded-md border-l-4 border-[#58a6ff]">
+                            <i data-lucide="award" class="w-5 h-5 text-[#00ffaa] flex-shrink-0 mr-3 mt-1"></i>
+                            <div>
+                                <a href="https://drive.google.com/file/d/1mkiebVMOgsTOxRV7iMAJqHKL-Ki2uAR_/view?usp=sharing" target="_blank" class="font-semibold text-[#58a6ff] hover:text-[#00ffaa] transition-colors">
+                                    Oracle Certification
+                                </a>
+                                <p class="text-sm text-gray-400">Verified Database Certification</p>
+                            </div>
+                        </li>
+                        
+                        <!-- Existing Certifications -->
+                        <li class="flex items-start bg-[#161b22] p-3 rounded-md border-l-4 border-[#58a6ff]">
+                            <i data-lucide="certificate" class="w-5 h-5 text-[#00ffaa] flex-shrink-0 mr-3 mt-1"></i>
+                            <div>
+                                <p class="font-semibold text-[#58a6ff]">Data Science and AI</p>
+                                <p class="text-sm text-gray-400">Certification from Code Basics</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start bg-[#161b22] p-3 rounded-md border-l-4 border-[#58a6ff]">
+                            <i data-lucide="cpu" class="w-5 h-5 text-[#00ffaa] flex-shrink-0 mr-3 mt-1"></i>
+                            <div>
+                                <p class="font-semibold text-[#58a6ff]">CSE and Next Gen Technologies</p>
+                                <p class="text-sm text-gray-400">Certification from IIT Mandi</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+
+                <!-- 6. ACHIEVEMENTS -->
+                <section class="full-width-section border-b border-gray-700 pb-8">
+                    <h2 class="section-title text-3xl font-bold">Achievements</h2>
+                    <ul class="space-y-4 text-gray-300">
+                        <li class="flex items-start">
+                            <i data-lucide="trophy" class="w-5 h-5 text-yellow-500 flex-shrink-0 mr-3 mt-1"></i>
+                            <div>
+                                <p class="font-semibold flex items-center text-[#00ffaa]">
+                                    Hackathon Winner 
+                                    <!-- UPDATED CERTIFICATE LINK -->
+                                    <a href="https://drive.google.com/file/d/1K5s52KIypf_68WXaUPXenhM2ZsYcmx18/view?usp=sharing" target="_blank" class="ml-3 text-sm font-normal text-[#58a6ff] hover:text-[#00ffaa] transition-colors border-b border-dashed border-transparent hover:border-[#00ffaa]">
+                                        (View Certificate)
+                                    </a>
+                                </p>
+                                <p class="text-sm text-gray-400">Growth Ninja Hackathon at IIT Hyderabad</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <i data-lucide="code" class="w-5 h-5 text-blue-500 flex-shrink-0 mr-3 mt-1"></i>
+                            <div>
+                                <p class="font-semibold text-[#00ffaa]">Competitive Programming</p>
+                                <p class="text-sm text-gray-400">Solved 100+ LeetCode Problems</p>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- 7. RESUME LINK EXTENSION -->
+                <section class="full-width-section pt-8 border-gray-700">
+                    <a 
+                        href="https://drive.google.com/file/d/1yGxOdtFwnJlGyQyG4ZyL6D-97wvIXxoy/view?usp=sharing" 
+                        target="_blank" 
+                        class="inline-flex items-center justify-center w-full sm:w-auto px-8 py-4 border-2 border-[#00ffaa] text-lg font-bold rounded-xl shadow-lg text-black bg-[#00ffaa] hover:bg-transparent hover:text-[#00ffaa] transition duration-300 ease-in-out transform hover:scale-[1.02] focus:outline-none focus:ring-4 focus:ring-[#00ffaa] focus:ring-opacity-50"
+                    >
+                        <i data-lucide="file-text" class="w-6 h-6 mr-3"></i>
+                        Download Full Resume (PDF)
+                    </a>
+                </section>
+
+
+                <!-- 8. CONTACT SECTION (At the very bottom) -->
+                <section class="full-width-section pt-10 border-t border-gray-700">
+                    <h2 class="section-title text-3xl font-bold">Contact</h2>
+                    <div class="text-gray-300 space-y-4 flex flex-col sm:flex-row flex-wrap gap-x-12 gap-y-4">
+                        
+                        <!-- Email -->
+                        <div class="flex items-center">
+                            <i data-lucide="mail" class="w-6 h-6 mr-3 text-[#00ffaa] flex-shrink-0"></i>
+                            <span>vishnuvardhan6840@gmail.com</span>
+                        </div>
+                        
+                        <!-- Phone -->
+                        <div class="flex items-center">
+                            <i data-lucide="phone" class="w-6 h-6 mr-3 text-[#00ffaa] flex-shrink-0"></i>
+                            <span>+91-8309859093</span>
+                        </div>
+                        
+                        <!-- LinkedIn -->
+                        <a href="https://www.linkedin.com/in/vishnu-vardhan-1a7591244/" target="_blank" class="flex items-center hover:text-[#00ffaa] transition-colors">
+                            <i data-lucide="linkedin" class="w-6 h-6 mr-3 text-[#00ffaa] flex-shrink-0"></i>
+                            <span>LinkedIn Profile</span>
+                        </a>
+
+                        <!-- GitHub -->
+                        <a href="https://github.com/atermoiement-1" target="_blank" class="flex items-center hover:text-[#00ffaa] transition-colors">
+                            <i data-lucide="github" class="w-6 h-6 mr-3 text-[#00ffaa] flex-shrink-0"></i>
+                            <span>GitHub Profile</span>
+                        </a>
+                    </div>
+                </section>
+
+            </main>
+
+            <!-- FOOTER -->
+            <footer class="p-6 md:p-10 bg-[#0d1117] text-gray-500 text-center text-sm rounded-b-3xl border-t border-[#21262d]">
+                <p>Designed and built as a professional portfolio for Vishnu Vardhan Sathani. All rights reserved &copy; 2024</p>
+            </footer>
+
+        </div>
+    </div>
+
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+</html>
